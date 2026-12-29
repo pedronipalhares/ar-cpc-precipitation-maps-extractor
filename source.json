@@ -1,0 +1,22 @@
+{
+  "name": "Argentina · CPC precipitation maps",
+  "hosts": [
+    "www.cpc.ncep.noaa.gov"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "ar_cpc_precipitation_maps",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [],
+        "assets": [
+          "maps/CPC/Argentina/**/*"
+        ]
+      },
+      "required": []
+    }
+  ]
+}
